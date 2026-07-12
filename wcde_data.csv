@@ -1,0 +1,39 @@
+Source: Wittgenstein Centre for Demography and Global Human Capital (2023). Wittgenstein Centre Data Explorer Version 3.0
+Available at: www.wittgensteincentre.org/dataexplorer 
+
+""
+"Net Migration Flows"
+"The number of immigrants minus the number of emigrants over a five-year period. Available in all scenarios, and at country level. It is expressed in thousands. Global net migration does not sum up to zero – see the FAQ for more details."
+"Medium (SSP2)"
+" "
+"Area","Period","Net"
+"Bulgaria","1990-1995",-135
+"Bulgaria","1995-2000",-91.6
+"Bulgaria","2000-2005",-34.7
+"Bulgaria","2005-2010",-25.2
+"Bulgaria","2015-2020",-67.4
+"Bulgaria","2020-2025",-26.9
+"Czech Republic","1990-1995",18.5
+"Czech Republic","1995-2000",28.4
+"Czech Republic","2000-2005",103.5
+"Czech Republic","2005-2010",139.1
+"Czech Republic","2015-2020",15
+"Czech Republic","2020-2025",43.9
+"Hungary","1990-1995",88.7
+"Hungary","1995-2000",80
+"Hungary","2000-2005",58.8
+"Hungary","2005-2010",87.8
+"Hungary","2015-2020",96.8
+"Hungary","2020-2025",38.3
+"Poland","1990-1995",-205.2
+"Poland","1995-2000",-188.4
+"Poland","2000-2005",233.3
+"Poland","2005-2010",-104.6
+"Poland","2015-2020",-41.1
+"Poland","2020-2025",-36.7
+"Romania","1990-1995",-305.5
+"Romania","1995-2000",-410.4
+"Romania","2000-2005",-485.2
+"Romania","2005-2010",-650.3
+"Romania","2015-2020",-255.7
+"Romania","2020-2025",-215.1
